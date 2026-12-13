@@ -1,0 +1,67 @@
+.lab-section {
+    max-width: 850px;
+    margin: 24px auto;
+    font-family: Arial, sans-serif;
+}
+
+.layout-float {
+    width: 100%;
+    border: 1px solid #cccccc;
+    box-sizing: border-box;
+}
+
+.layout-float * {
+    box-sizing: border-box;
+}
+
+.fl-top {
+    width: 100%;
+    padding: 16px;
+    background-color: #6fd5f5;
+    color: #111111;
+    font-weight: bold;
+    text-align: center;
+}
+
+.fl-middle {
+    width: 100%;
+}
+
+.fl-col {
+    float: left;
+    width: 33.3333%;
+    min-height: 220px;
+    padding: 16px;
+    color: #111111;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.fl-img-left {
+    background-color: #9df2b0;
+}
+
+.fl-img-mid {
+    background-color: #f6f69b;
+}
+
+.fl-text-right {
+    background-color: #eb93f0;
+}
+
+.fl-bottom {
+    width: 100%;
+    padding: 16px;
+    background-color: #f2d59b;
+    color: #111111;
+    font-weight: bold;
+    text-align: center;
+}
+
+.clearfix::after {
+    content: "";
+    display: table;
+    clear: both;
+}
